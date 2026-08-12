@@ -51,9 +51,9 @@ const weatherId = document.createElement("p");
 cityName.classList.add("cityName");
 cityHumidity.classList.add("cityHumidity");
 
-cityName.innerHTML = city;
-cityTemp.innerHTML = `${temp}K`
-cityHumidity.innerHTML = humidity;
+cityName.innerHTML = `City Name: ${city}`;
+cityTemp.innerHTML = `Temperature: ${temp}K`
+cityHumidity.innerHTML = `Humidity: ${humidity}`;
 weatherDescription.innerHTML = `Weather Type: ${description}`;
 weatherId.innerHTML = displayEmoji(id);
 
@@ -64,7 +64,6 @@ Card.appendChild(cityTemp);
 Card.appendChild(cityHumidity);
 Card.appendChild(weatherDescription);
 Card.appendChild(weatherId);
-console.log(data);
 
 }
 function displayEmoji(id) {
